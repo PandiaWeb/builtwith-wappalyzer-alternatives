@@ -15,6 +15,7 @@ Product | Pricing | API | Good BuiltWith Alternative | Stacks Tracked | Integrat
 **[StackScan⭐](https://www.stackscan.com)** | **Lifetime Deal + subscription** | ✅ | ✅ | **~55,000** | CSV, API
 [6sense](https://6sense.com) | Enterprise pricing (~$15k+/yr) | ✅ | ⚠️ Enterprise-focused | ~30,000+ | Salesforce, HubSpot, Marketo
 [TheirStack](https://theirstack.com) | Custom pricing | ✅ | ✅ | ~20,000+ | API + CSV
+[Stack Lookup](https://stacklookup.ai/companies) | Free 5K credits · $79/mo+ | ✅ | ✅ | 185M+ domains · 54M+ companies | Browser extension, REST, MCP, CSV
 [Bloomberry](https://www.bloomberry.com) | Custom pricing | ✅ | ⚠️ Partial | Not publicly disclosed | CRM integrations
 [WhatRuns](https://www.whatruns.com) | Freemium | ❌ Limited | ⚠️ Lightweight | Few thousand+ | Chrome extension
 [SimilarTech](https://www.similartech.com) | ~$200–$500+/mo | ✅ | ✅ | Large-scale dataset | CRM exports
